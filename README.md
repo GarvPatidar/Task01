@@ -35,7 +35,7 @@ in one place.
 
 ## Project Structure
 
-alok-projects/
+Task01/
 │
 ├── frontend/   Landing page and admin panel user interface  
 ├── backend/    Backend APIs and server-side logic  
